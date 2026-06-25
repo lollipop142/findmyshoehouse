@@ -1,0 +1,2515 @@
+<!-- FIND MY SHOE HOUSE — COMPLETE HEADER + HERO WITH IMAGE LOGO -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --fm-green:#00834d;
+  --fm-green-dark:#006c40;
+  --fm-navy:#06172d;
+  --fm-text:#33443f;
+  --fm-border:#e4ece7;
+  --fm-soft:#f4faf6;
+  --fm-pink:#f6c8d8;
+}
+
+#fm-header,
+#fm-header *,
+#fm-hero,
+#fm-hero *{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body{
+  margin:0;
+  overflow-x:hidden;
+  font-family:"Manrope",sans-serif;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+#fm-header{
+  position:sticky;
+  top:0;
+  z-index:99999;
+  width:100%;
+  background:#fff;
+  border-top:2px solid var(--fm-pink);
+  border-bottom:1px solid var(--fm-border);
+  transition:box-shadow .25s ease;
+}
+
+#fm-header.is-scrolled{
+  box-shadow:0 10px 28px rgba(6,23,45,.09);
+}
+
+.fm-header-container{
+  position:relative;
+  width:min(1450px,92%);
+  min-height:96px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  gap:25px;
+  transition:.25s ease;
+}
+
+#fm-header.is-scrolled .fm-header-container{
+  min-height:76px;
+}
+
+/* LEFT MENU */
+.fm-header-left{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+
+.fm-header-menu{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.fm-header-menu a{
+  position:relative;
+  padding:7px 0;
+  color:var(--fm-navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:800;
+  white-space:nowrap;
+  transition:.2s ease;
+}
+
+.fm-header-menu a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0;
+  height:2px;
+  background:var(--fm-green);
+  transition:.2s ease;
+}
+
+.fm-header-menu a:hover{
+  color:var(--fm-green);
+}
+
+.fm-header-menu a:hover::after{
+  width:100%;
+}
+
+/* CENTER IMAGE LOGO */
+.fm-logo{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+}
+
+.fm-logo-image{
+  width:200px;
+  height: 90px;
+}
+
+.fm-logo-image img{
+  display:block;
+  width:300px;
+
+  height:1200px;
+ 
+  object-fit:contain;
+}
+
+/* RIGHT PHONE + CTA */
+.fm-header-right{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:17px;
+}
+
+.fm-header-phone{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:var(--fm-navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:800;
+  white-space:nowrap;
+  transition:.2s ease;
+}
+
+.fm-header-phone:hover{
+  color:var(--fm-green);
+}
+
+.fm-phone-icon{
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:var(--fm-soft);
+  color:var(--fm-green);
+  font-size:15px;
+}
+
+.fm-header-cta{
+  min-height:48px;
+  padding:13px 20px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:var(--fm-green);
+  color:#fff;
+  text-decoration:none;
+  font-size:12px;
+  line-height:1;
+  font-weight:800;
+  white-space:nowrap;
+  transition:.2s ease;
+}
+
+.fm-header-cta:hover{
+  background:var(--fm-green-dark);
+  transform:translateY(-1px);
+}
+
+/* MOBILE MENU BUTTON */
+.fm-menu-toggle{
+  display:none;
+  width:44px;
+  height:44px;
+  padding:0;
+  border:1px solid var(--fm-border);
+  border-radius:8px;
+  background:#fff;
+  color:var(--fm-navy);
+  cursor:pointer;
+}
+
+.fm-menu-toggle span{
+  width:20px;
+  height:2px;
+  display:block;
+  margin:4px auto;
+  background:currentColor;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+#fm-hero{
+  width:100%;
+  overflow:hidden;
+  color:var(--fm-navy);
+  background:
+    radial-gradient(circle at 85% 48%, rgba(219,244,231,.92) 0%, rgba(244,250,247,.64) 33%, rgba(255,255,255,0) 65%),
+    linear-gradient(105deg,#fff 0%,#fff 55%,#f4faf7 100%);
+}
+
+.fm-hero-container{
+  width:min(1450px,92%);
+  min-height:640px;
+  margin:0 auto;
+  padding:66px 0 72px;
+  display:grid;
+  grid-template-columns:.92fr 1.08fr;
+  align-items:center;
+  gap:76px;
+}
+
+.fm-hero-content{
+  max-width:630px;
+}
+
+.fm-hero-title{
+  max-width:640px;
+  margin:0 0 22px;
+  color:var(--fm-navy);
+  font-size:59px;
+  line-height:1.05;
+  letter-spacing:-3.1px;
+  font-weight:800;
+}
+
+.fm-hero-text{
+  max-width:590px;
+  margin:0 0 23px;
+  color:var(--fm-text);
+  font-size:18px;
+  line-height:1.65;
+  font-weight:500;
+}
+
+.fm-hero-benefits{
+  display:grid;
+  gap:11px;
+  margin:28px 0 33px;
+}
+
+.fm-hero-benefit{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  color:var(--fm-navy);
+  font-size:15px;
+  line-height:1.35;
+  font-weight:700;
+}
+
+.fm-hero-check{
+  width:21px;
+  height:21px;
+  display:grid;
+  place-items:center;
+  flex:0 0 21px;
+  border-radius:50%;
+  background:var(--fm-green);
+  color:#fff;
+  font-size:12px;
+  font-weight:800;
+}
+
+.fm-hero-actions{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.fm-hero-btn{
+  min-height:57px;
+  padding:14px 24px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1.5px solid var(--fm-green);
+  border-radius:8px;
+  font-size:15px;
+  line-height:1.2;
+  font-weight:800;
+  text-decoration:none;
+  transition:.2s ease;
+}
+
+.fm-hero-btn-primary{
+  min-width:290px;
+  background:var(--fm-green);
+  color:#fff;
+  box-shadow:0 18px 35px rgba(0,131,77,.16);
+}
+
+.fm-hero-btn-primary:hover{
+  background:var(--fm-green-dark);
+  transform:translateY(-2px);
+}
+
+.fm-hero-btn-outline{
+  min-width:215px;
+  background:#fff;
+  color:var(--fm-green);
+}
+
+.fm-hero-btn-outline:hover{
+  background:var(--fm-soft);
+}
+
+/* HERO IMAGE SLIDESHOW */
+.fm-hero-image-wrap{
+  position:relative;
+  width:100%;
+  height:520px;
+  overflow:hidden;
+  border-radius:0 0 0 155px;
+  box-shadow:0 26px 70px rgba(7,20,38,.12);
+}
+
+.fm-hero-slide{
+  position:absolute;
+  inset:0;
+  opacity:0;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  animation:fmHeroSlides 20s infinite ease-in-out;
+  transform:scale(1);
+}
+
+.fm-hero-slide:nth-child(1){
+  background-image:url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=90");
+  animation-delay:0s;
+}
+
+.fm-hero-slide:nth-child(2){
+  background-image:url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=90");
+  animation-delay:5s;
+}
+
+.fm-hero-slide:nth-child(3){
+  background-image:url("https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1800&q=90");
+  animation-delay:10s;
+}
+
+.fm-hero-slide:nth-child(4){
+  background-image:url("https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1800&q=90");
+  animation-delay:15s;
+}
+
+@keyframes fmHeroSlides{
+  0%{opacity:0;transform:scale(1)}
+  5%{opacity:1}
+  22%{opacity:1;transform:scale(1.07)}
+  27%{opacity:0;transform:scale(1.08)}
+  100%{opacity:0}
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media(max-width:1180px){
+  .fm-header-menu{gap:17px;}
+  .fm-header-menu a{font-size:12px;}
+  .fm-header-phone{font-size:12px;}
+  .fm-header-cta{padding:13px 15px;}
+}
+
+@media(max-width:950px){
+  .fm-header-container{
+    min-height:80px;
+    grid-template-columns:1fr auto 1fr;
+  }
+
+  .fm-header-phone{
+    display:none;
+  }
+
+  .fm-menu-toggle{
+    display:block;
+  }
+
+  .fm-header-left{
+    position:static;
+  }
+
+  .fm-header-menu{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    padding:18px 7%;
+    display:none;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:0;
+    background:#fff;
+    border-bottom:1px solid var(--fm-border);
+    box-shadow:0 16px 30px rgba(6,23,45,.08);
+  }
+
+  .fm-header-menu.is-open{
+    display:flex;
+  }
+
+  .fm-header-menu a{
+    width:100%;
+    padding:14px 0;
+    border-bottom:1px solid #edf2ef;
+    font-size:15px;
+  }
+
+  .fm-header-menu a:last-child{
+    border-bottom:0;
+  }
+
+  .fm-hero-container{
+    gap:45px;
+  }
+
+  .fm-hero-title{
+    font-size:50px;
+  }
+}
+
+@media(max-width:850px){
+  .fm-hero-container{
+    grid-template-columns:1fr;
+    gap:40px;
+    padding:52px 0 58px;
+  }
+
+  .fm-hero-title{
+    font-size:49px;
+  }
+
+  .fm-hero-image-wrap{
+    height:410px;
+  }
+}
+
+@media(max-width:560px){
+  .fm-header-container,
+  .fm-hero-container{
+    width:min(100% - 34px,1450px);
+  }
+
+  .fm-header-container{
+    min-height:72px;
+    gap:10px;
+  }
+
+  .fm-logo-image{
+    width:145px;
+    height:58px;
+  }
+
+  .fm-logo-image img{
+    max-width:145px;
+    max-height:54px;
+  }
+
+  .fm-header-cta{
+    display:none;
+  }
+
+  .fm-menu-toggle{
+    width:40px;
+    height:40px;
+  }
+
+  .fm-hero-container{
+    padding:42px 0 50px;
+  }
+
+  .fm-hero-title{
+    font-size:39px;
+    letter-spacing:-2px;
+  }
+
+  .fm-hero-text{
+    font-size:15px;
+    line-height:1.62;
+  }
+
+  .fm-hero-benefit{
+    font-size:14px;
+  }
+
+  .fm-hero-actions{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .fm-hero-btn,
+  .fm-hero-btn-primary,
+  .fm-hero-btn-outline{
+    width:100%;
+    min-width:0;
+  }
+
+  .fm-hero-image-wrap{
+    height:290px;
+    border-radius:0 0 0 85px;
+  }
+}
+</style>
+
+<header id="fm-header">
+  <div class="fm-header-container">
+
+    <div class="fm-header-left">
+      <nav class="fm-header-menu" id="fm-header-menu">
+        <a href="#fm-hero">Home</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#fm-services">Our Services</a>
+        <a href="#fm-how-it-works">How It Works</a>
+        <a href="#fm-contact">Contact</a>
+      </nav>
+    </div>
+
+    <!-- YOUR UPLOADED LOGO -->
+    <a href="#fm-hero" class="fm-logo fm-logo-image" aria-label="Find My Shoe House Home Loans">
+      <img src="findmyshoehouse.png" alt="Find My Shoe House Home Loans">
+    </a>
+
+    <div class="fm-header-right">
+      <a href="tel:1300123456" class="fm-header-phone">
+        <span class="fm-phone-icon">☎</span>
+        <span>1300 123 456</span>
+      </a>
+
+      <a href="#fm-contact" class="fm-header-cta">Get My Free Review</a>
+
+      <button class="fm-menu-toggle" id="fm-menu-toggle" type="button" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<section id="fm-hero">
+  <div class="fm-hero-container">
+
+    <div class="fm-hero-content">
+      <h1 class="fm-hero-title">Could You Get a Better Home Loan Deal?</h1>
+
+      <p class="fm-hero-text">
+        Compare home loan options with experienced mortgage brokers — without the pressure.
+        Whether you are buying, refinancing or investing, we can help connect you with the right broker for your situation.
+      </p>
+
+      <div class="fm-hero-benefits">
+        <div class="fm-hero-benefit">
+          <span class="fm-hero-check">✓</span>
+          Free, no-obligation home loan review
+        </div>
+
+        <div class="fm-hero-benefit">
+          <span class="fm-hero-check">✓</span>
+          Access to a wide range of lender options
+        </div>
+
+        <div class="fm-hero-benefit">
+          <span class="fm-hero-check">✓</span>
+          Support from enquiry through to settlement
+        </div>
+      </div>
+
+      <div class="fm-hero-actions">
+        <a href="#fm-contact" class="fm-hero-btn fm-hero-btn-primary">
+          Get My Free Home Loan Review
+        </a>
+
+        <a href="#fm-services" class="fm-hero-btn fm-hero-btn-outline">
+          View Our Services
+        </a>
+      </div>
+    </div>
+
+    <div class="fm-hero-image-wrap">
+      <div class="fm-hero-slide"></div>
+      <div class="fm-hero-slide"></div>
+      <div class="fm-hero-slide"></div>
+      <div class="fm-hero-slide"></div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const header = document.getElementById("fm-header");
+  const menuToggle = document.getElementById("fm-menu-toggle");
+  const menu = document.getElementById("fm-header-menu");
+
+  function handleHeaderScroll() {
+    header.classList.toggle("is-scrolled", window.scrollY > 35);
+  }
+
+  handleHeaderScroll();
+  window.addEventListener("scroll", handleHeaderScroll);
+
+  if (menuToggle && menu) {
+    menuToggle.addEventListener("click", function () {
+      menu.classList.toggle("is-open");
+    });
+
+    menu.querySelectorAll("a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        menu.classList.remove("is-open");
+      });
+    });
+  }
+});
+</script>
+<!-- WHY CHOOSE FIND MY SHOE HOUSE — PREMIUM OUTLINE CARDS -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#why-us,
+#why-us *{
+  box-sizing:border-box;
+}
+
+#why-us{
+  width:100%;
+  padding:78px 0 86px;
+  background:#fff;
+  font-family:'Manrope',sans-serif;
+  color:#06172d;
+}
+
+.fm-why-container{
+  width:min(1220px,90%);
+  margin:0 auto;
+}
+
+.fm-why-title{
+  max-width:720px;
+  margin:0 auto 46px;
+  text-align:center;
+}
+
+.fm-why-title h2{
+  margin:0 0 13px;
+  color:#06172d;
+  font-size:36px;
+  line-height:1.15;
+  letter-spacing:-1.4px;
+  font-weight:800;
+}
+
+.fm-why-title p{
+  max-width:650px;
+  margin:0 auto;
+  color:#5a6965;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+.fm-why-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+}
+
+.fm-why-card{
+  min-height:365px;
+  padding:44px 26px 38px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  border:1.5px solid #00834d;
+  border-radius:20px;
+  background:#fff;
+  text-align:center;
+  box-shadow:none;
+  transition:.22s ease;
+}
+
+.fm-why-card:hover{
+  transform:translateY(-5px);
+  border-color:#006c40;
+  box-shadow:0 18px 38px rgba(0,131,77,.10);
+}
+
+.fm-why-icon{
+  width:72px;
+  height:72px;
+  margin:0 auto 27px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#edf7f1;
+  color:#00834d;
+}
+
+.fm-why-icon svg{
+  width:34px;
+  height:34px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.fm-why-card h3{
+  max-width:270px;
+  margin:0 0 17px;
+  color:#06172d;
+  font-size:21px;
+  line-height:1.25;
+  letter-spacing:-.7px;
+  font-weight:800;
+}
+
+.fm-why-card p{
+  max-width:285px;
+  margin:0 auto;
+  color:#53635f;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+/* TABLET */
+@media(max-width:1050px){
+  .fm-why-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  #why-us{
+    padding:56px 0 62px;
+  }
+
+  .fm-why-container{
+    width:min(100% - 34px,1220px);
+  }
+
+  .fm-why-title{
+    margin-bottom:34px;
+  }
+
+  .fm-why-title h2{
+    font-size:30px;
+  }
+
+  .fm-why-title p{
+    font-size:15px;
+  }
+
+  .fm-why-grid{
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+
+  .fm-why-card{
+    min-height:330px;
+    padding:40px 24px 34px;
+    border-radius:18px;
+  }
+
+  .fm-why-card h3{
+    font-size:20px;
+  }op
+
+  .fm-why-card p{
+    font-size:15px;
+  }
+}
+</style>
+
+<section id="why-us">
+  <div class="fm-why-container">
+
+    <div class="fm-why-title">
+      <h2>Why choose Find My Shoe House?</h2>
+      <p>
+        Find My Shoe House makes it easier to take the first step towards your home loan goals by connecting you with experienced mortgage brokers.
+      </p>
+    </div>
+
+    <div class="fm-why-grid">
+
+      <!-- CARD 1 -->
+      <div class="fm-why-card">
+        <div class="fm-why-icon">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M11 31 32 13l21 18"></path>
+            <path d="M17 29v23h30V29"></path>
+            <path d="M26 52V39h12v13"></path>
+            <path d="M22 25v-8h8v3"></path>
+          </svg>
+        </div>
+
+        <h3>Home loan options made simple</h3>
+
+        <p>
+          Whether you are buying, refinancing or investing, we help you understand the next step.
+        </p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="fm-why-card">
+        <div class="fm-why-icon">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="20"></circle>
+            <path d="M32 18v28"></path>
+            <path d="M41 25c0-6-18-6-18 1 0 8 18 5 18 13 0 7-18 7-18 0"></path>
+          </svg>
+        </div>
+
+        <h3>A second opinion on your loan</h3>
+
+        <p>
+          Your current loan may no longer be the right fit. A review could uncover better rates, features or repayments.
+        </p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="fm-why-card">
+        <div class="fm-why-icon">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M12 52h40"></path>
+            <path d="M18 52V27h13v25"></path>
+            <path d="M35 52V14h13v38"></path>
+            <path d="M22 34h5M22 42h5M39 23h5M39 32h5M39 41h5"></path>
+          </svg>
+        </div>
+
+        <h3>Access to more lender options</h3>
+
+        <p>
+          We can connect you with brokers who compare options from major banks, specialist lenders and non-bank lenders.
+        </p>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="fm-why-card">
+        <div class="fm-why-icon">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 8 52 16v15c0 14-8 24-20 29C20 55 12 45 12 31V16l20-8Z"></path>
+            <path d="m23 32 6 6 13-15"></path>
+          </svg>
+        </div>
+
+        <h3>Simple, obligation-free enquiry</h3>
+
+        <p>
+          Tell us what you need and we can refer your enquiry to an authorised mortgage broker who can discuss suitable options.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FIND MY SHOE HOUSE — SERVICES WE OFFER -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-services,
+#fm-services *{
+  box-sizing:border-box;
+}
+
+#fm-services{
+  width:100%;
+  padding:82px 0 90px;
+  background:#fbfcfb;
+  font-family:'Manrope',sans-serif;
+  color:#06172d;
+}
+
+.fm-services-container{
+  width:min(1220px,90%);
+  margin:0 auto;
+}
+
+.fm-services-title{
+  max-width:720px;
+  margin:0 auto 46px;
+  text-align:center;
+}
+
+.fm-services-title h2{
+  margin:0 0 13px;
+  font-size:37px;
+  line-height:1.15;
+  letter-spacing:-1.4px;
+  font-weight:800;
+}
+
+.fm-services-title p{
+  max-width:650px;
+  margin:0 auto;
+  color:#5a6965;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+.fm-services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+
+/* CARD */
+.fm-service-card{
+  position:relative;
+  min-height:340px;
+  overflow:hidden;
+  border-radius:18px;
+  background:#fff;
+  color:#06172d;
+  text-decoration:none;
+  box-shadow:0 14px 38px rgba(7,20,38,.09);
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+
+.fm-service-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 28px 60px rgba(0,131,77,.16);
+}
+
+/* PHOTO */
+.fm-service-photo{
+  position:relative;
+  width:100%;
+  height:220px;
+  overflow:hidden;
+}
+
+.fm-service-photo::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(6,23,45,0) 30%,rgba(6,23,45,.18) 100%);
+  transition:.35s ease;
+}
+
+.fm-service-photo img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  transition:transform .55s ease;
+}
+
+.fm-service-card:hover .fm-service-photo img{
+  transform:scale(1.1);
+}
+
+.fm-service-card:hover .fm-service-photo::after{
+  background:linear-gradient(180deg,rgba(0,131,77,.02) 20%,rgba(0,131,77,.35) 100%);
+}
+
+/* WHITE TEXT BOX */
+.fm-service-info{
+  position:absolute;
+  left:22px;
+  right:22px;
+  bottom:22px;
+  min-height:108px;
+  padding:25px 22px 20px 88px;
+  background:#fff;
+  border-radius:0 0 13px 13px;
+  box-shadow:0 14px 30px rgba(7,20,38,.10);
+  transition:bottom .35s ease;
+}
+
+.fm-service-card:hover .fm-service-info{
+  bottom:28px;
+}
+
+/* GREEN ICON BOX */
+.fm-service-icon{
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:70px;
+  height:70px;
+  display:grid;
+  place-items:center;
+  background:#00834d;
+  color:#fff;
+}
+
+.fm-service-icon svg{
+  width:32px;
+  height:32px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.9;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.fm-service-info h3{
+  margin:0 0 7px;
+  color:#06172d;
+  font-size:19px;
+  line-height:1.2;
+  letter-spacing:-.55px;
+  font-weight:800;
+}
+
+.fm-service-info p{
+  margin:0;
+  color:#5a6965;
+  font-size:13px;
+  line-height:1.55;
+  font-weight:500;
+}
+
+/* TABLET */
+@media(max-width:950px){
+  .fm-services-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  #fm-services{
+    padding:58px 0 64px;
+  }
+
+  .fm-services-container{
+    width:min(100% - 34px,1220px);
+  }
+
+  .fm-services-title{
+    margin-bottom:34px;
+  }
+
+  .fm-services-title h2{
+    font-size:30px;
+  }
+
+  .fm-services-title p{
+    font-size:15px;
+  }
+
+  .fm-services-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .fm-service-card{
+    min-height:325px;
+  }
+
+  .fm-service-photo{
+    height:215px;
+  }
+}
+</style>
+
+<section id="fm-services">
+  <div class="fm-services-container">
+
+    <div class="fm-services-title">
+      <h2>Services we offer</h2>
+      <p>
+        Whatever stage you are at, Find My Shoe House can connect you with a mortgage broker to help explore suitable home loan options.
+      </p>
+    </div>
+
+    <div class="fm-services-grid">
+
+      <!-- 1 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=90" alt="First home loans">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <path d="M10 31 32 13l22 18"></path>
+              <path d="M17 29v24h30V29"></path>
+              <path d="M26 53V40h12v13"></path>
+            </svg>
+          </div>
+          <h3>First Home Loans</h3>
+          <p>Explore borrowing power, deposit options and the path to your first home.</p>
+        </div>
+      </a>
+
+      <!-- 2 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=90" alt="Refinancing">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <path d="M48 22a19 19 0 0 0-31-5"></path>
+              <path d="M48 12v10H38"></path>
+              <path d="M16 42a19 19 0 0 0 31 5"></path>
+              <path d="M16 52V42h10"></path>
+              <path d="M32 20v24"></path>
+              <path d="M39 26c0-5-14-5-14 1 0 7 14 5 14 11 0 6-14 6-14 0"></path>
+            </svg>
+          </div>
+          <h3>Refinancing</h3>
+          <p>See whether your current home loan could be better suited to your needs.</p>
+        </div>
+      </a>
+
+      <!-- 3 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=90" alt="Investment loans">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <path d="M12 52h40"></path>
+              <path d="M18 52V30h14v22"></path>
+              <path d="M36 52V16l16 6v30"></path>
+              <path d="M22 38h5M22 45h5M42 28h4M42 36h4M42 44h4"></path>
+            </svg>
+          </div>
+          <h3>Investment Loans</h3>
+          <p>Discuss finance options for your next investment property opportunity.</p>
+        </div>
+      </a>
+
+      <!-- 4 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=90" alt="Second home loans">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <path d="M8 32 32 11l24 21"></path>
+              <path d="M14 30v23h36V30"></path>
+              <path d="M25 53V39h14v14"></path>
+              <path d="M43 22v-9h7v15"></path>
+            </svg>
+          </div>
+          <h3>Second Home Loans</h3>
+          <p>Find suitable finance options for your next property or home upgrade.</p>
+        </div>
+      </a>
+
+      <!-- 5 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=90" alt="Loan comparison">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <rect x="14" y="10" width="36" height="44" rx="3"></rect>
+              <path d="M23 22h18M23 31h18M23 40h10"></path>
+              <path d="m39 41 4 4 8-9"></path>
+            </svg>
+          </div>
+          <h3>Loan Comparison</h3>
+          <p>Compare features, rates and lender options with guidance from a broker.</p>
+        </div>
+      </a>
+
+      <!-- 6 -->
+      <a href="#fm-contact" class="fm-service-card">
+        <div class="fm-service-photo">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=90" alt="End-to-end support">
+        </div>
+        <div class="fm-service-info">
+          <div class="fm-service-icon">
+            <svg viewBox="0 0 64 64">
+              <path d="M12 34h12l7-10 8 16 6-8h7"></path>
+              <path d="M16 17h32"></path>
+              <path d="M16 47h32"></path>
+              <circle cx="16" cy="17" r="3"></circle>
+              <circle cx="48" cy="47" r="3"></circle>
+            </svg>
+          </div>
+          <h3>End-to-End Support</h3>
+          <p>Receive support from your first enquiry through to application and settlement.</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- SECOND OPINION SECTION — FIXED SIZE + FULL CREAM BACKGROUND -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-second-opinion,
+#fm-second-opinion *{
+  box-sizing:border-box;
+}
+
+#fm-second-opinion{
+  width:100%;
+  padding:68px 0;
+  overflow:hidden;
+  background:#fbf8f1;
+  font-family:'Manrope',sans-serif;
+  color:#071426;
+}
+
+.fm-second-container{
+  width:min(1280px,90%);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:46% 54%;
+  align-items:center;
+  gap:55px;
+}
+
+/* LEFT TEXT */
+.fm-second-content{
+  padding:10px 0;
+}
+
+.fm-second-content h2{
+  margin:0 0 24px;
+  max-width:540px;
+  font-size:44px;
+  line-height:1.1;
+  letter-spacing:-1.8px;
+  font-weight:800;
+}
+
+.fm-second-content > p{
+  margin:0 0 28px;
+  max-width:560px;
+  color:#33413f;
+  font-size:16px;
+  line-height:1.72;
+  font-weight:500;
+}
+
+.fm-second-list{
+  list-style:none;
+  padding:0;
+  margin:0 0 34px;
+}
+
+.fm-second-list li{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:13px 0;
+  color:#1d2b29;
+  font-size:16px;
+  line-height:1.35;
+  font-weight:600;
+}
+
+.fm-second-list svg{
+  width:20px;
+  height:20px;
+  flex:0 0 20px;
+  color:#007a47;
+}
+
+.fm-second-btn{
+  width:max-content;
+  min-width:300px;
+  min-height:58px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:14px 25px;
+  border-radius:8px;
+  background:#007a47;
+  color:#fff;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:800;
+  box-shadow:0 17px 34px rgba(0,122,71,.16);
+}
+
+/* RIGHT IMAGE — SMALLER */
+.fm-second-image{
+  position:relative;
+  width:100%;
+  height:430px;
+  overflow:hidden;
+  border-radius:110px 0 0 0;
+  background:
+    linear-gradient(90deg,rgba(251,248,241,.10),rgba(251,248,241,0)),
+    url("https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=1500&q=90") center/cover no-repeat;
+}
+
+.fm-second-badge{
+  position:absolute;
+  right:28px;
+  bottom:28px;
+  width:165px;
+  min-height:165px;
+  padding:22px 17px;
+  border-radius:11px;
+  background:#007a47;
+  color:#fff;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 18px 36px rgba(0,80,50,.20);
+}
+
+.fm-second-badge svg{
+  width:38px;
+  height:38px;
+  margin-bottom:13px;
+  color:#fff;
+}
+
+.fm-second-badge p{
+  margin:0;
+  color:#fff;
+  font-size:13px;
+  line-height:1.45;
+  font-weight:800;
+}
+
+/* TABLET */
+@media(max-width:1000px){
+  .fm-second-container{
+    grid-template-columns:1fr 1fr;
+    gap:38px;
+  }
+
+  .fm-second-content h2{
+    font-size:36px;
+  }
+
+  .fm-second-content > p,
+  .fm-second-list li{
+    font-size:14px;
+  }
+
+  .fm-second-image{
+    height:380px;
+  }
+}
+
+/* MOBILE */
+@media(max-width:760px){
+  #fm-second-opinion{
+    padding:52px 0;
+  }
+
+  .fm-second-container{
+    grid-template-columns:1fr;
+    gap:34px;
+  }
+
+  .fm-second-content h2{
+    font-size:34px;
+  }
+
+  .fm-second-image{
+    height:350px;
+    border-radius:85px 0 0 0;
+  }
+}
+
+@media(max-width:520px){
+  #fm-second-opinion{
+    padding:42px 0;
+  }
+
+  .fm-second-container{
+    width:min(100% - 34px,1280px);
+  }
+
+  .fm-second-content h2{
+    font-size:29px;
+    letter-spacing:-1.1px;
+  }
+
+  .fm-second-content > p,
+  .fm-second-list li{
+    font-size:14px;
+  }
+
+  .fm-second-btn{
+    width:100%;
+    min-width:0;
+  }
+
+  .fm-second-image{
+    height:280px;
+    border-radius:65px 0 0 0;
+  }
+
+  .fm-second-badge{
+    right:16px;
+    bottom:16px;
+    width:135px;
+    min-height:135px;
+    padding:14px 10px;
+  }
+
+  .fm-second-badge p{
+    font-size:11px;
+  }
+}
+</style>
+
+<section id="fm-second-opinion">
+  <div class="fm-second-container">
+
+    <div class="fm-second-content">
+      <h2>A second opinion could save you thousands</h2>
+
+      <p>
+        Your current home loan may no longer be the best fit for your situation.
+        A quick review could uncover more suitable rates, features or repayment options.
+      </p>
+
+      <ul class="fm-second-list">
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.8 1.4 1.4-7 7.2Z"/></svg>Access to a broad range of lenders</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.8 1.4 1.4-7 7.2Z"/></svg>Guidance from experienced mortgage brokers</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.8 1.4 1.4-7 7.2Z"/></svg>No confusing bank jargon</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.8 1.4 1.4-7 7.2Z"/></svg>Simple, obligation-free enquiry</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.8 1.4 1.4-7 7.2Z"/></svg>Support from application to settlement</li>
+      </ul>
+
+      <a href="#fm-contact" class="fm-second-btn">Get My Free Home Loan Review</a>
+    </div>
+
+    <div class="fm-second-image">
+      <div class="fm-second-badge">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3">
+          <path d="M32 6 52 14v15c0 14-8.5 24-20 29C20.5 53 12 43 12 29V14l20-8Z"/>
+          <path d="m23 32 6 6 13-14"/>
+        </svg>
+        <p>A better loan today could mean thousands back in your pocket.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- HOW IT WORKS SECTION -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-how-it-works,
+#fm-how-it-works *{
+  box-sizing:border-box;
+}
+
+#fm-how-it-works{
+  width:100%;
+  padding:64px 0 70px;
+  background:#fff;
+  font-family:'Manrope',sans-serif;
+  color:#071426;
+}
+
+.fm-how-container{
+  width:min(1160px,90%);
+  margin:0 auto;
+}
+
+.fm-how-title{
+  max-width:650px;
+  margin:0 auto 42px;
+  text-align:center;
+}
+
+.fm-how-title h2{
+  margin:0 0 11px;
+  font-size:30px;
+  line-height:1.15;
+  letter-spacing:-1.1px;
+  font-weight:800;
+}
+
+.fm-how-title p{
+  margin:0;
+  color:#63716e;
+  font-size:14px;
+  line-height:1.6;
+  font-weight:500;
+}
+
+.fm-how-steps{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:32px;
+}
+
+.fm-how-step{
+  position:relative;
+  text-align:center;
+  padding:0 10px;
+}
+
+/* BROKEN / DASHED LINE BETWEEN STEP NUMBERS */
+.fm-how-step:not(:last-child)::after{
+  content:"";
+  position:absolute;
+  top:15px;
+  left:64%;
+  width:72%;
+  border-top:2px dashed #d6ded9;
+  z-index:0;
+}
+
+.fm-how-num{
+  position:relative;
+  z-index:1;
+  width:30px;
+  height:30px;
+  margin:0 auto 18px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#007a47;
+  color:#fff;
+  font-size:13px;
+  font-weight:800;
+  box-shadow:0 0 0 5px #fff;
+}
+
+.fm-how-icon{
+  width:54px;
+  height:54px;
+  margin:0 auto 18px;
+  color:#007a47;
+}
+
+.fm-how-step h3{
+  margin:0 0 9px;
+  font-size:15px;
+  line-height:1.25;
+  letter-spacing:-.35px;
+  font-weight:800;
+}
+
+.fm-how-step p{
+  margin:0 auto;
+  max-width:175px;
+  color:#566461;
+  font-size:13px;
+  line-height:1.55;
+  font-weight:500;
+}
+
+@media(max-width:850px){
+  .fm-how-steps{
+    grid-template-columns:repeat(2,1fr);
+    gap:42px 26px;
+  }
+
+  .fm-how-step::after{
+    display:none;
+  }
+}
+
+@media(max-width:520px){
+  #fm-how-it-works{
+    padding:48px 0 54px;
+  }
+
+  .fm-how-title{
+    margin-bottom:34px;
+  }
+
+  .fm-how-title h2{
+    font-size:27px;
+  }
+
+  .fm-how-steps{
+    grid-template-columns:1fr;
+    gap:36px;
+  }
+}
+</style>
+
+<section id="fm-how-it-works">
+  <div class="fm-how-container">
+
+    <div class="fm-how-title">
+      <h2>Finding your next loan option is simple</h2>
+      <p>From your first enquiry to settlement, we make it easy to understand your next steps.</p>
+    </div>
+
+    <div class="fm-how-steps">
+
+      <div class="fm-how-step">
+        <div class="fm-how-num">1</div>
+
+        <svg class="fm-how-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 10h24l8 8v36H18z"/>
+          <path d="M42 10v10h10"/>
+          <path d="M25 25h16M25 33h14M25 41h10"/>
+          <path d="M11 18h7M11 27h7M11 36h7M11 45h7"/>
+          <path d="m43 43 4 4 9-11"/>
+        </svg>
+
+        <h3>Tell us what you need</h3>
+        <p>Complete a quick form about your property and finance goals.</p>
+      </div>
+
+      <div class="fm-how-step">
+        <div class="fm-how-num">2</div>
+
+        <svg class="fm-how-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="24" cy="24" r="8"/>
+          <circle cx="42" cy="26" r="7"/>
+          <path d="M10 52c1.5-10 8-16 14-16s12.5 6 14 16"/>
+          <path d="M34 52c1-7 5-12 10-12s9 5 10 12"/>
+        </svg>
+
+        <h3>We review your enquiry</h3>
+        <p>We match your situation with a suitable broker from our network.</p>
+      </div>
+
+      <div class="fm-how-step">
+        <div class="fm-how-num">3</div>
+
+        <svg class="fm-how-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="30" cy="30" r="18"/>
+          <path d="M42 42l12 12"/>
+          <path d="M18 30 30 20l12 10"/>
+          <path d="M22 29v13h16V29"/>
+          <path d="M28 42v-8h4v8"/>
+        </svg>
+
+        <h3>Explore your options</h3>
+        <p>A broker will contact you to discuss possible loan options and next steps.</p>
+      </div>
+
+      <div class="fm-how-step">
+        <div class="fm-how-num">4</div>
+
+        <svg class="fm-how-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M24 34l8 8c3 3 7 3 10 0l10-10"/>
+          <path d="M24 34l-8-8 8-8 10 10"/>
+          <path d="M40 34l8-8-8-8-10 10"/>
+          <path d="M16 26 8 34l10 10"/>
+          <path d="M48 26l8 8-10 10"/>
+        </svg>
+
+        <h3>Move forward with confidence</h3>
+        <p>Get support through the application process, right through to settlement.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- FIND MY SHOE HOUSE — COMPACT CONTACT SECTION -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-contact,
+#fm-contact *{
+  box-sizing:border-box;
+}
+
+#fm-contact{
+  width:100%;
+  padding:78px 0;
+  background:#f5f9f6;
+  font-family:'Manrope',sans-serif;
+  color:#06172d;
+}
+
+.fm-contact-container{
+  width:min(1180px,90%);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:52px;
+  align-items:start; /* keeps both sides aligned from the top */
+}
+
+/* LEFT CONTENT */
+.fm-contact-content{
+  padding-top:8px; /* moved higher to align with form heading */
+}
+
+.fm-contact-content h2{
+  max-width:500px;
+  margin:0 0 18px;
+  color:#06172d;
+  font-size:44px;
+  line-height:1.1;
+  letter-spacing:-1.8px;
+  font-weight:800;
+}
+
+.fm-contact-content > p{
+  max-width:510px;
+  margin:0 0 28px;
+  color:#40514c;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+.fm-contact-details{
+  display:grid;
+  gap:14px;
+}
+
+.fm-contact-detail{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  color:#06172d;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:800;
+}
+
+.fm-contact-detail:hover{
+  color:#00834d;
+}
+
+.fm-contact-detail-icon{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  flex:0 0 42px;
+  border-radius:50%;
+  background:#e5f3eb;
+  color:#00834d;
+}
+
+.fm-contact-detail-icon svg{
+  width:20px;
+  height:20px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.fm-contact-detail span small{
+  display:block;
+  margin-bottom:2px;
+  color:#6c7a76;
+  font-size:11px;
+  font-weight:700;
+}
+
+/* FORM */
+.fm-contact-form-wrap{
+  width:100%;
+  max-width:650px;
+  justify-self:end;
+  padding:30px 32px;
+  border:1px solid #dfe9e3;
+  border-radius:15px;
+  background:#fff;
+  box-shadow:0 18px 45px rgba(6,23,45,.07);
+}
+
+.fm-contact-form-wrap h3{
+  margin:0 0 20px;
+  color:#06172d;
+  font-size:25px;
+  line-height:1.2;
+  letter-spacing:-.9px;
+  font-weight:800;
+}
+
+.fm-contact-form{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px 16px;
+}
+
+.fm-contact-field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.fm-contact-field.full{
+  grid-column:1 / -1;
+}
+
+.fm-contact-field label{
+  color:#06172d;
+  font-size:12px;
+  font-weight:800;
+}
+
+.fm-contact-field input,
+.fm-contact-field select,
+.fm-contact-field textarea{
+  width:100%;
+  min-height:45px;
+  padding:10px 12px;
+  border:1px solid #d7e2dc;
+  border-radius:7px;
+  outline:none;
+  background:#fff;
+  color:#06172d;
+  font-family:'Manrope',sans-serif;
+  font-size:13px;
+  font-weight:500;
+  transition:.2s ease;
+}
+
+.fm-contact-field textarea{
+  min-height:76px;
+  resize:vertical;
+}
+
+.fm-contact-field input:focus,
+.fm-contact-field select:focus,
+.fm-contact-field textarea:focus{
+  border-color:#00834d;
+  box-shadow:0 0 0 3px rgba(0,131,77,.10);
+}
+
+.fm-contact-consent{
+  grid-column:1 / -1;
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  margin-top:1px;
+  color:#52625d;
+  font-size:11px;
+  line-height:1.45;
+  font-weight:500;
+}
+
+.fm-contact-consent input{
+  width:15px;
+  height:15px;
+  margin-top:1px;
+  flex:0 0 15px;
+  accent-color:#00834d;
+}
+
+.fm-contact-consent a{
+  color:#00834d;
+  font-weight:800;
+  text-decoration:underline;
+}
+
+.fm-contact-submit{
+  grid-column:1 / -1;
+  width:100%;
+  min-height:50px;
+  border:0;
+  border-radius:7px;
+  background:#00834d;
+  color:#fff;
+  cursor:pointer;
+  font-family:'Manrope',sans-serif;
+  font-size:14px;
+  font-weight:800;
+  transition:.2s ease;
+}
+
+.fm-contact-submit:hover{
+  background:#006c40;
+}
+
+/* TABLET */
+@media(max-width:950px){
+  .fm-contact-container{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+
+  .fm-contact-content{
+    padding-top:0;
+  }
+
+  .fm-contact-form-wrap{
+    max-width:none;
+    justify-self:stretch;
+  }
+
+  .fm-contact-content h2{
+    font-size:40px;
+  }
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  #fm-contact{
+    padding:58px 0;
+  }
+
+  .fm-contact-container{
+    width:min(100% - 34px,1180px);
+  }
+
+  .fm-contact-content h2{
+    font-size:33px;
+    letter-spacing:-1.3px;
+  }
+
+  .fm-contact-content > p{
+    font-size:15px;
+  }
+
+  .fm-contact-form-wrap{
+    padding:24px 18px;
+    border-radius:13px;
+  }
+
+  .fm-contact-form-wrap h3{
+    font-size:22px;
+  }
+
+  .fm-contact-form{
+    grid-template-columns:1fr;
+    gap:14px;
+  }
+
+  .fm-contact-field.full,
+  .fm-contact-consent,
+  .fm-contact-submit{
+    grid-column:auto;
+  }
+
+  .fm-contact-field textarea{
+    min-height:72px;
+  }
+}
+</style>
+
+<section id="fm-contact">
+  <div class="fm-contact-container">
+
+    <div class="fm-contact-content">
+      <h2>Ready to explore your home loan options?</h2>
+
+      <p>
+        Tell us what you are looking for and we can connect you with an experienced mortgage broker to discuss suitable loan options.
+      </p>
+
+      <div class="fm-contact-details">
+
+        <a href="tel:1300123456" class="fm-contact-detail">
+          <span class="fm-contact-detail-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .8 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.7 2.9.8a2 2 0 0 1 1.6 1.9Z"></path>
+            </svg>
+          </span>
+          <span>
+            <small>Call us today</small>
+            1300 123 456
+          </span>
+        </a>
+
+        <a href="mailto:hello@findmyshoehouse.com.au" class="fm-contact-detail">
+          <span class="fm-contact-detail-icon">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+          </span>
+          <span>
+            <small>Email us</small>
+            hello@findmyshoehouse.com.au
+          </span>
+        </a>
+
+        <div class="fm-contact-detail">
+          <span class="fm-contact-detail-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </span>
+          <span>
+            <small>Talk to a broker</small>
+            Monday – Friday, 8:30am – 5:30pm
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="fm-contact-form-wrap">
+      <h3>Get your free home loan review</h3>
+
+      <form class="fm-contact-form">
+
+        <div class="fm-contact-field">
+          <label>First Name *</label>
+          <input type="text" name="first_name" required>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Last Name *</label>
+          <input type="text" name="last_name" required>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Mobile Number *</label>
+          <input type="tel" name="mobile" required>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Email Address *</label>
+          <input type="email" name="email" required>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Postcode *</label>
+          <input type="text" name="postcode" required>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>What are you looking to do? *</label>
+          <select name="loan_type" required>
+            <option value="">Select an option</option>
+            <option>First Home Loan</option>
+            <option>Refinancing</option>
+            <option>Investment Loan</option>
+            <option>Second Home Loan</option>
+            <option>Loan Comparison</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Approximate Loan Amount *</label>
+          <input type="text" name="loan_amount" placeholder="$">
+        </div>
+
+        <div class="fm-contact-field">
+          <label>Best Time to Contact You *</label>
+          <select name="contact_time">
+            <option value="">Select an option</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+        </div>
+
+        <div class="fm-contact-field full">
+          <label>Message (optional)</label>
+          <textarea name="message" placeholder="Anything else we should know?"></textarea>
+        </div>
+
+        <label class="fm-contact-consent">
+          <input type="checkbox" required>
+          <span>
+            I agree to be contacted by Find My Shoe House and/or an authorised mortgage broker regarding my enquiry. I have read the <a href="#">Privacy Policy</a>.
+          </span>
+        </label>
+
+        <button type="submit" class="fm-contact-submit">
+          Get My Free Home Loan Review
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA BANNER SECTION -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-cta-banner,
+#fm-cta-banner *{
+  box-sizing:border-box;
+}
+
+#fm-cta-banner{
+  width:100%;
+  padding:70px 0;
+  background:#fff;
+  font-family:'Manrope',sans-serif;
+}
+
+.fm-cta-container{
+  width:min(1220px,90%);
+  margin:0 auto;
+}
+
+.fm-cta-box{
+  min-height:230px;
+  border-radius:22px;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(0,83,58,.96) 0%,rgba(0,83,58,.90) 42%,rgba(0,83,58,.20) 68%,rgba(0,83,58,0) 100%),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=90") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding:46px 52px;
+}
+
+.fm-cta-content{
+  max-width:440px;
+  color:#fff;
+}
+
+.fm-cta-content h2{
+  margin:0 0 12px;
+  font-size:34px;
+  line-height:1.12;
+  letter-spacing:-1.1px;
+  font-weight:800;
+}
+
+.fm-cta-content p{
+  margin:0 0 24px;
+  color:rgba(255,255,255,.86);
+  font-size:15px;
+  line-height:1.6;
+  font-weight:500;
+}
+
+.fm-cta-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:13px 24px;
+  border-radius:8px;
+  background:#fff;
+  color:#006c40;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:800;
+  transition:.2s ease;
+}
+
+.fm-cta-btn:hover{
+  transform:translateY(-2px);
+}
+
+@media(max-width:700px){
+  #fm-cta-banner{
+    padding:48px 0;
+  }
+
+  .fm-cta-box{
+    min-height:260px;
+    padding:34px 26px;
+    background:
+      linear-gradient(90deg,rgba(0,83,58,.96) 0%,rgba(0,83,58,.86) 65%,rgba(0,83,58,.40) 100%),
+      url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=90") center/cover no-repeat;
+  }
+
+  .fm-cta-content h2{
+    font-size:28px;
+  }
+}
+</style>
+
+<section id="fm-cta-banner">
+  <div class="fm-cta-container">
+    <div class="fm-cta-box">
+      <div class="fm-cta-content">
+        <h2>Let’s find the right home loan for you</h2>
+        <p>Connect with a mortgage broker and get personalised home loan guidance.</p>
+        <a href="#fm-contact" class="fm-cta-btn">Talk to an Expert</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FIND MY SHOE HOUSE — FOOTER SECTION -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+#fm-footer,
+#fm-footer *{
+  box-sizing:border-box;
+}
+
+#fm-footer{
+  width:100%;
+  background:#004f3a;
+  color:#fff;
+  font-family:'Manrope',sans-serif;
+}
+
+.fm-footer-container{
+  width:min(1220px,90%);
+  margin:0 auto;
+  padding:58px 0 28px;
+}
+
+.fm-footer-grid{
+  display:grid;
+  grid-template-columns:1.25fr .8fr .9fr 1.1fr;
+  gap:46px;
+  padding-bottom:42px;
+  border-bottom:1px solid rgba(255,255,255,.16);
+}
+
+.fm-footer-logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.fm-footer-logo-icon{
+  width:42px;
+  height:42px;
+  color:#fff;
+}
+
+.fm-footer-logo-text{
+  color:#fff;
+  font-size:19px;
+  line-height:.88;
+  letter-spacing:-.6px;
+  font-weight:800;
+}
+
+.fm-footer-logo-text small{
+  display:block;
+  margin-top:7px;
+  font-size:8px;
+  letter-spacing:4px;
+  font-weight:800;
+}
+
+.fm-footer-about p{
+  max-width:295px;
+  margin:0 0 22px;
+  color:rgba(255,255,255,.78);
+  font-size:14px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+.fm-footer-social{
+  display:flex;
+  gap:10px;
+}
+
+.fm-footer-social a{
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:800;
+  transition:.2s ease;
+}
+
+.fm-footer-social a:hover{
+  background:#fff;
+  color:#004f3a;
+}
+
+.fm-footer-col h3{
+  margin:0 0 18px;
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+}
+
+.fm-footer-links{
+  display:grid;
+  gap:10px;
+}
+
+.fm-footer-links a{
+  color:rgba(255,255,255,.76);
+  text-decoration:none;
+  font-size:14px;
+  line-height:1.4;
+  font-weight:500;
+  transition:.2s ease;
+}
+
+.fm-footer-links a:hover{
+  color:#fff;
+  transform:translateX(3px);
+}
+
+.fm-footer-contact{
+  display:grid;
+  gap:13px;
+}
+
+.fm-footer-contact-item{
+  display:flex;
+  align-items:flex-start;
+  gap:11px;
+  color:rgba(255,255,255,.78);
+  font-size:14px;
+  line-height:1.55;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.fm-footer-contact-item svg{
+  width:18px;
+  height:18px;
+  margin-top:2px;
+  flex:0 0 18px;
+  color:#fff;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.fm-footer-bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  padding-top:24px;
+  color:rgba(255,255,255,.68);
+  font-size:13px;
+  font-weight:500;
+}
+
+.fm-footer-bottom-links{
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+.fm-footer-bottom-links a{
+  color:rgba(255,255,255,.72);
+  text-decoration:none;
+}
+
+.fm-footer-bottom-links a:hover{
+  color:#fff;
+}
+
+@media(max-width:900px){
+  .fm-footer-grid{
+    grid-template-columns:1fr 1fr;
+    gap:36px;
+  }
+}
+
+@media(max-width:560px){
+  .fm-footer-container{
+    width:min(100% - 34px,1220px);
+    padding:46px 0 24px;
+  }
+
+  .fm-footer-grid{
+    grid-template-columns:1fr;
+    gap:32px;
+  }
+
+  .fm-footer-bottom{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .fm-footer-bottom-links{
+    flex-wrap:wrap;
+    gap:14px 20px;
+  }
+}
+</style>
+
+<footer id="fm-footer">
+  <div class="fm-footer-container">
+
+    <div class="fm-footer-grid">
+
+      <div class="fm-footer-about">
+        <div class="fm-footer-logo">
+          <svg class="fm-footer-logo-icon" viewBox="0 0 64 64" fill="currentColor">
+            <path d="M8 30.5 32 10l24 20.5v24A3.5 3.5 0 0 1 52.5 58H40V42H24v16H11.5A3.5 3.5 0 0 1 8 54.5v-24Z"/>
+          </svg>
+
+          <div class="fm-footer-logo-text">
+            FIND MY<br>
+            SHOE HOUSE
+            <small>HOME LOANS</small>
+          </div>
+        </div>
+
+        <p>
+          Helping Australians take the first step towards better home loan options by connecting them with experienced mortgage brokers.
+        </p>
+
+        <div class="fm-footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="fm-footer-col">
+        <h3>Quick Links</h3>
+        <div class="fm-footer-links">
+          <a href="#top">Home</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#fm-services">Services</a>
+          <a href="#fm-how-it-works">How It Works</a>
+          <a href="#fm-contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="fm-footer-col">
+        <h3>Services</h3>
+        <div class="fm-footer-links">
+          <a href="#fm-contact">First Home Loans</a>
+          <a href="#fm-contact">Refinancing</a>
+          <a href="#fm-contact">Investment Loans</a>
+          <a href="#fm-contact">Second Home Loans</a>
+          <a href="#fm-contact">Loan Comparison</a>
+          <a href="#fm-contact">End-to-End Support</a>
+        </div>
+      </div>
+
+      <div class="fm-footer-col">
+        <h3>Contact Us</h3>
+        <div class="fm-footer-contact">
+
+          <a href="tel:1300123456" class="fm-footer-contact-item">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .8 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.7 2.9.8a2 2 0 0 1 1.6 1.9Z"></path>
+            </svg>
+            1300 123 456
+          </a>
+
+          <a href="mailto:hello@findmyshoehouse.com.au" class="fm-footer-contact-item">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+            hello@findmyshoehouse.com.au
+          </a>
+
+          <div class="fm-footer-contact-item">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+            Monday – Friday, 8:30am – 5:30pm
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="fm-footer-bottom">
+      <div>© 2026 Find My Shoe House. All rights reserved.</div>
+
+      <div class="fm-footer-bottom-links">
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms-and-conditions">Terms & Conditions</a>
+        <a href="#">Powered by Home Loan Solutions</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
